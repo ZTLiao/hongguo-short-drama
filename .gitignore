@@ -1,0 +1,29 @@
+# Build output
+target/
+*.class
+*.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Runtime & secrets (never commit real device profiles / login credentials)
+config/session.json
+config/session.json.bak-*
+config/login.json
+config/login-auth/
+config/devices.json
+
+# Logs / captures / temp
+logs/
+*.log
+.tmp/
+.loomy-browser-downloads/
+.workbuddy/
+
+# OS
+.DS_Store
+Thumbs.db

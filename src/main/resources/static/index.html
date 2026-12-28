@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="红果短剧纯服务端模拟演示：推荐 / 榜单 / 搜索 / 在线观看 / 短信登录">
+  <title>红果短剧 · 服务端模拟演示</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/home" aria-label="返回首页">
+        <span class="brand-mark" aria-hidden="true">果</span>
+        <span class="brand-text">红果短剧<small>服务端模拟演示</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="主导航">
+        <a href="#/home" data-nav="home">推荐</a>
+        <a href="#/rank" data-nav="rank">榜单</a>
+        <a href="#/search" data-nav="search">搜索</a>
+        <a href="#/me" data-nav="me">我的</a>
+      </nav>
+      <div class="userbox" id="userbox"></div>
+    </div>
+  </header>
+
+  <main id="app" class="app" aria-live="polite">
+    <div class="loading-block">正在加载…</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="disclaimer">学术研究与安全学习演示 · 数据来自红果短剧公开接口，仅供学习交流，请勿用于商业用途。</p>
+      <p class="foot-meta" id="footMeta"></p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

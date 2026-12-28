@@ -1,0 +1,7 @@
+{
+  "cookie": "替换为你从红果客户端登录态中抓取的真实 cookie",
+  "x-tt-token": "替换为真实 x-tt-token（可选，若 cookie 已含登录态可省略）",
+  "uid": "可选：真实用户 uid，仅用于状态展示",
+  "expiresAt": 0,
+  "source": "byo-import"
+}

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this project in research, please cite it as below."
+title: "hongguo-short-drama: pure-algorithm reconstruction and verification of a mobile app request-signing protocol"
+type: software
+license: GPL-3.0-only
+version: 1.0.0
+date-released: 2026-12-28
+keywords:
+  - request signing
+  - device fingerprint
+  - protocol reverse engineering
+  - Frida
+  - differential oracle
+authors:
+  - name: "hongguo-short-drama contributors"
